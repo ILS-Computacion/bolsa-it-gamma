@@ -11,16 +11,6 @@
 
 ## 2. Integrantes
 
-| Rol | Nombre | GitHub | Prefijo de tareas |
-|---|---|---|---|
-| Líder | Sebastián López | @accurateend143 | LID |
-| Revisor | Ivo Albacete | @IvoAlbacete | REV |
-| Analista mayor | Thiago Fajin | @thiago846 | ANA |
-| Validador 1 (tests M1) | Facundo Coca | @Facu-Coca | VA1 |
-| Validador 2 (tests M4 e integración) | Agustín Porcelli | @AgusPorce | VA2 |
-| Analista menor + documentador | Vicente Cánobas | @vicente592 | ANM |
-| Integrador | Nicolás Ferreyra | @NicoFerreyra07 | INT |
-
 - **Suplente del líder:** Ivo.
 - **Suplente del revisor:** [a definir].
 - **Revisión cruzada (P4):** a gamma la revisa el revisor de alfa; el revisor de gamma (Ivo) revisa a beta.
